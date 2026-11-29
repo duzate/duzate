@@ -9,7 +9,7 @@ Hoje sou o responsável pela TI de uma distribuidora de autopeças: desenvolvo r
 | Projeto | O que é | Stack |
 |---|---|---|
 | [**duFood**](https://github.com/duzate/duFood) · [demo](https://du-food.vercel.app) | Assistente de receitas com **RAG**: busca semântica num banco vetorial e respostas geradas por LLM em streaming | Python, FastAPI, Amazon Bedrock (Claude, Cohere Embed), S3 Vectors, Lambda, Terraform, GitHub Actions, Next.js |
-| [**EstudoFlow**](https://estudoflow-rho.vercel.app) | Hub de estudos com login e sincronização entre dispositivos | Vercel, Supabase (Auth + PostgreSQL) |
+| [**EstudoFlow**](https://estudoflow-rho.vercel.app) | Plataforma de estudos para concursos: extrai disciplinas e tópicos de editais com IA, banco de questões e sincronização entre dispositivos | React, Vite, Vercel Functions, Supabase (Auth + PostgreSQL com RLS), Gemini API |
 
 ## 🛠️ Stack
 
